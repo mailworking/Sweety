@@ -1,0 +1,58 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle, #ff5f6d, #ffc371);
+      font-family: 'Arial', sans-serif;
+      overflow: hidden;
+    }
+    .container {
+      text-align: center;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    .heart {
+      font-size: 140px;
+      animation: beat 1.2s infinite;
+    }
+    h1 {
+      color: white;
+      font-size: 26px;
+      margin-top: 10px;
+    }
+    p {
+      color: white;
+      font-size: 18px;
+      opacity: 0.9;
+    }
+    @keyframes beat {
+      0% { transform: scale(1); }
+      25% { transform: scale(1.1); }
+      50% { transform: scale(1); }
+      75% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="heart">❤️</div>
+    <h1>I Love You</h1>
+    <p>Always & Forever</p>
+  </div>
+</body>
+</html>
